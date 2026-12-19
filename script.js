@@ -3,7 +3,7 @@ const slides = document.querySelectorAll(".slide");
 let currentSlide = 0;
 
 function changeSlide(){
-    slides[currentSlides].classList.remove("active");
+    slides[currentSlide].classList.remove("active");
 
     currentSlide++;
 
