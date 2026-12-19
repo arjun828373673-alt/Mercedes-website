@@ -1,3 +1,3 @@
 const slides = document.querySelectorAll(".slide");
 
-let
+let current
