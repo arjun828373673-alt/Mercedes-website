@@ -19,3 +19,9 @@ body {
     align-items: center;
     text-align: center;
 }
+
+.section-hero {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
