@@ -25,3 +25,15 @@ body {
     inset: 0;
     z-index: 1;
 }
+
+.slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transform: scale(1.05);
+    transition: opacity 1.5s ease,
+                transform 5s ease
+}
+
