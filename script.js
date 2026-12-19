@@ -11,7 +11,7 @@ function changeSlide(){
         currentSlide = 0;
     }
 
-    slides[currentSlide].classList.add("achive");
+    slides[currentSlide].classList.add("active");
 }
 
 setInterval(changeSlide, 4000);
