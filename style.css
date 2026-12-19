@@ -37,3 +37,8 @@ body {
                 transform 5s ease
 }
 
+.slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
