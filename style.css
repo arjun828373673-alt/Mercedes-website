@@ -114,3 +114,28 @@ body {
     letter-spacing: 2px;
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
 }
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.buttons button {
+    min-width: 130px;
+    padding: 14px 25px;
+    border: 1px solid #d4af37;
+    border-radius: 2px;
+    background: rgba(0, 0, 0, 0.28);
+    color: #fff;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease,
+    border-color 0.25s ease, transform 0.25s ease;
+}
