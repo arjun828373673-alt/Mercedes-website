@@ -140,3 +140,66 @@ body {
     border-color 0.25s ease, transform 0.25s ease;
 }
 
+.buttons button:hover {
+    background: #d4af37;
+    border-color: #d4af37;
+    color: #111;
+    transform: translateY(-2px);
+}
+
+.buttons button:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (max-widht: 600px) {
+    .navbar {
+        min-height: 65px;
+        padding: 10px 16px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .brand h1 {
+        font-size: 19px;
+    }
+
+    .hero-content {
+        width: 92%;
+    }
+
+    .hero-content h2 {
+        margin-bottom: 24px;
+        font-size: clamp(23px, 7vw, 32px);
+        letter-spacing: 1px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    .buttons button {
+        min-width: 0;
+        padding: 12px 16px;
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+}
+
+@media (max-width: 360px) {
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons .buttons {
+        padding: 10px 12px;
+        font-size: 10px;
+    }
+}
