@@ -63,7 +63,7 @@ body {
     left: 0;
     z-index: 5;
     width: 100%;
-    min-height: 76px;
+    min-height: 100px;
     display: flex;
     align-items: center;
     padding: 12px 34px;
