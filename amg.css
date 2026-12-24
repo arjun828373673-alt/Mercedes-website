@@ -53,3 +53,9 @@
     letter-spacing: 2px;
     text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75); 
 }
+
+.btn {
+    padding: 14px 14px;
+    border: 1px solid #d4af37;
+    border-radius: 20px;
+}
